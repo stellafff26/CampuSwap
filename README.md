@@ -227,3 +227,43 @@ Start your Android emulator, then:
 ```
 flutter run
 ```
+
+## Screenshots
+
+Screens below show the main app screens and example flows. Each caption describes what is visible in the image.
+
+### Home and product browsing
+
+| Home screen | Search results | Product details |
+|---|---|---|
+| ![Home screen showing marketplace listings and bottom navigation](Snapshots/home.png) | ![Search screen showing matching product listings](Snapshots/search.png) | ![Product detail screen with listing information and purchase action](Snapshots/product_detail.png) |
+
+The home screen is the entry point for browsing listings. Search narrows listings by keyword, and the product detail view shows information needed before purchase.
+
+### Authentication and profile
+
+| Sign up | Sign in | Profile | Insights dashboard |
+|---|---|---|---|
+| ![Sign up form for creating an account](Snapshots/sign_up.png) | ![Sign in form for an existing account](Snapshots/sign_in.png) | ![User profile with account and marketplace options](Snapshots/profile.png) | ![Dashboard with listing statistics and category insights](Snapshots/dashboard.png) |
+
+These images cover account creation and login, then the profile area and its listing analytics.
+
+### Listings and AI
+
+| AI-assisted product upload | Sold listing | Purchase restriction |
+|---|---|---|
+| ![Product upload screen with AI autofill for listing details](Snapshots/uploadwithAIautofill.png) | ![Product listing marked as sold](Snapshots/item%20sold.png) | ![Screen explaining that the current user cannot buy their own listing](Snapshots/cannot%20buy%20my%20product.png) |
+
+The upload screen demonstrates AI autofill, while the other images show a sold item and the restriction against buying one's own product.
+
+### Chat and payments
+
+| AI chat reply | Public profile from chat | Unread chat notification | Payment confirmation |
+|---|---|---|---|
+| ![Chat screen with AI suggested replies](Snapshots/chatwithAIassistant.png) | ![Another user's public profile opened from chat](Snapshots/chat%20pubProfile.png) | ![Chat inbox with a new message notification](Snapshots/chat_notify.png) | ![Payment screen in the purchase flow](Snapshots/payment.png) |
+
+| Payment successful | Log out |
+|---|---|
+| ![Successful payment confirmation before continuing to order chat](Snapshots/pay_success.png) | ![Log out confirmation screen](Snapshots/log_out.png) |
+
+These screens show the chat assistance and notification flow, the public profile entry point, and the payment and logout confirmations.
